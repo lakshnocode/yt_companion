@@ -1,0 +1,10 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/api/youtube/getVideo": "pages/api/youtube/getVideo.js",
+  "/": "pages/index.js",
+  "/api/auth/oauth-url": "pages/api/auth/oauth-url.js",
+  "/api/notes": "pages/api/notes.js",
+  "/api/youtube/comment": "pages/api/youtube/comment.js"
+}
